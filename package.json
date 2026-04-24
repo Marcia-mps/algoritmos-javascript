@@ -1,0 +1,25 @@
+{
+  "name": "algoritmos-javascript",
+  "version": "1.0.0",
+  "description": "Este repositório contém a implementação de algoritmos básicos em JavaScript, incluindo cálculo de MDC, manipulação de arrays e operações matemáticas.",
+  "main": "indice-maior-menor.js",
+  "scripts": {
+    "test": "jest"
+  },
+
+"repository": {
+  "type": "git",
+  "url": "git+https://github.com/Marcia-mps/algoritmos-javascript.git"
+},
+"keywords": [],
+"author": "",
+"license": "ISC",
+"type": "commonjs",
+"bugs": {
+  "url": "https://github.com/Marcia-mps/algoritmos-javascript/issues"
+},
+"homepage": "https://github.com/Marcia-mps/algoritmos-javascript#readme",
+"devDependencies": {
+  "jest": "^30.3.0"
+}
+}
