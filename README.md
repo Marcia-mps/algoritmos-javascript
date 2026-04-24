@@ -18,6 +18,7 @@ Este repositório contém a implementação de algoritmos básicos em JavaScript
 
 No terminal, execute:
 
+```bash
 node mdc.js
 node indice-maior-menor.js
 node multiplos.js
