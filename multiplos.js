@@ -10,4 +10,4 @@ function somarMultiplosDe5Ou7() {
   return soma;
 }
 
-console.log(`A soma dos múltiplos de 5 ou 7 abaixo de 1000 é: ${somarMultiplosDe5Ou7()}`);
+module.exports = somarMultiplosDe5Ou7;

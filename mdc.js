@@ -8,7 +8,4 @@ function calcularMDC(a, b) {
   return a;
 }
 
-const numero1 = 48;
-const numero2 = 18;
-
-console.log(`O MDC entre ${numero1} e ${numero2} é: ${calcularMDC(numero1, numero2)}`);
+module.exports = calcularMDC;
