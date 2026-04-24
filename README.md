@@ -10,6 +10,14 @@ Este repositório contém a implementação de algoritmos básicos em JavaScript
 
 ## Arquivos
 
-- `mdc.js`
-- `indice-maior-menor.js`
-- `multiplos.js`
+- mdc.js
+- indice-maior-menor.js
+- multiplos.js
+
+## Como executar
+
+No terminal, execute:
+
+node mdc.js
+node indice-maior-menor.js
+node multiplos.js
